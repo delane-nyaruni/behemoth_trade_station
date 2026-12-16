@@ -1,5 +1,5 @@
 ================================================================================
-BEHEMOTH MAILER ENGINE - GEAR RATIO SPECIFICATIONS MANUAL
+BEHEMOTH MAILER ENGINE - GEAR RATIO SPECIFICATIONS
 ================================================================================
 Formula for Runtime: (Batch Size x Delay) / 60 + 3 mins Setup
 Requirement: Runtime MUST be less than Timeout AND less than Cron Interval.
